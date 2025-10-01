@@ -53,7 +53,7 @@ com.supplier
 - **Spring Data JPA**
 - **Hibernate**
 - **Maven**
-- **MySQL** (or any configured database)
+- **PostgreSQL** (or any configured database)
 - **RESTful APIs**
 
 ---
