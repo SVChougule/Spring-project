@@ -28,6 +28,7 @@ The project follows a layered architecture (Controller → Service → DAO → R
 ## 📂 Project Structure
 
 com.supplier
+
 │── controller # REST Controllers (Customer, Supplier, Orders, Products)
 
 │── service # Business logic layer
