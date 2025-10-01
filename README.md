@@ -29,13 +29,21 @@ The project follows a layered architecture (Controller → Service → DAO → R
 
 com.supplier
 │── controller # REST Controllers (Customer, Supplier, Orders, Products)
+
 │── service # Business logic layer
+
 │── dao # DAO layer for intermediate logic
+
 │── repository # JPA repositories for DB interaction
+
 │── entity # Entity classes (Customer, Supplier, Orders, Products)
+
 │── dto # DTOs like OrderStatus (enum), ResponseStructure
+
 │── exception # Custom exceptions & global exception handler
+
 │── Application.java # Main Spring Boot Application
+
 
 ## ⚙️ Technologies Used
 
@@ -58,5 +66,5 @@ com.supplier
 
 
 
-## 📂 Project Structure
+
 
